@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2023/06/29/12648/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- 1. NAGŁÓWEK TECHNICZNY -->
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (2)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>2</WariantFormularza>
+    <DataWytworzeniaFa>2026-05-07T11:45:18.518566</DataWytworzeniaFa>
+    <SystemInfo>OCRService v1.0</SystemInfo>
+  </Naglowek>
+  <!-- 2. SPRZEDAWCA (Podmiot1) -->
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>9527449808</NIP>
+      <Nazwa detected="false"/>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+    </Adres>
+  </Podmiot1>
+  <!-- 3. NABYWCA (Podmiot2) -->
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP detected="false"/>
+      <Nazwa detected="false"/>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+    </Adres>
+  </Podmiot2>
+  <!-- 4. TREŚĆ FAKTURY -->
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <!-- data wystawienia -->
+    <P_1>2022-06-28</P_1>
+    <!-- numer faktury -->
+    <P_2>7/06/2022</P_2>
+    <!-- data sprzedaży -->
+    <P_6>2022-06-28</P_6>
+    <!-- Pozycje faktury -->
+    <!-- Podsumowanie VAT -->
+    <!-- suma netto dla stawki 23% -->
+    <P_13_1>120.00</P_13_1>
+    <!-- kwota VAT dla stawki 23% -->
+    <P_14_1>27,60</P_14_1>
+    <!-- kwota należności ogółem (brutto) -->
+    <P_15>147,60</P_15>
+  </Fa>
+</Faktura>
